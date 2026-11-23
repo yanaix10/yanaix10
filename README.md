@@ -72,14 +72,14 @@
 
 | # | Project | Contribution & Impact | PRs Merged |
 | :-: | :--- | :--- | :-: |
-| **01** | **[OpenSearch Go SDK](https://github.com/opensearch-project/opensearch-go)** | Re-architected bulk indexing with worker-partitioned queues and deterministic `documentID` shard hashing.<br/>Eliminated goroutine write contention with lock-free atomic round-robin fallback for unkeyed records. | [`#950`](https://github.com/opensearch-project/opensearch-go/pull/950) |
-| **02** | **[OpenSearch Dashboards](https://github.com/opensearch-project/dashboards-search-relevance)** | Hardened image preview rendering in Search Relevance Workbench against non-string field values.<br/>Prevented uncaught type error crashes and stabilized visual comparisons across search result schemas. | [`#973`](https://github.com/opensearch-project/dashboards-search-relevance/pull/973) |
-| **03** | **[OneBusAway Watchdog](https://github.com/OneBusAway/watchdog)** | Fixed dropped server recovery attribution by preserving original failing server metadata tags during reconciliation.<br/>Purged dead `duplicateEligible` logic and resolved false-positive Sentry recovery reporting for shared identities. | [`#183`](https://github.com/OneBusAway/watchdog/pull/183) |
-| **04** | **[Chorus OpenSearch](https://github.com/o19s/chorus-opensearch-edition)** | Implemented standalone Product Detail Page (`/product/:asin`) routing with direct OpenSearch middleware queries.<br/>Decoupled `CLICK_THROUGH` and conversion telemetry from cart actions, eliminating fabricated tracking events. | [`#192`](https://github.com/o19s/chorus-opensearch-edition/pull/192) |
-| **05** | **[Chorus OpenSearch](https://github.com/o19s/chorus-opensearch-edition)** | Resolved cross-session cart desynchronization by replacing DOM mutation with an event-driven `cart_updated` bus.<br/>Upgraded Docker environment to Node 20 and established end-to-end automated Playwright CI verification suites. | [`#190`](https://github.com/o19s/chorus-opensearch-edition/pull/190) |
-| **06** | **[Chorus OpenSearch](https://github.com/o19s/chorus-opensearch-edition)** | Enforced storage persistence for `client_id` and `session_id` to preserve user sessions across page reloads.<br/>Corrected schema field mappings for search queries and brand facet filters (`Brand.keyword` to `brand.keyword`). | [`#188`](https://github.com/o19s/chorus-opensearch-edition/pull/188) |
-| **07** | **[Chorus OpenSearch](https://github.com/o19s/chorus-opensearch-edition)** | Fixed product card `undefined $` pricing and missing brand labels using defensive property guards.<br/>Corrected UBI analytics payload identifiers by mapping undefined `item.id` to valid `item.asin` tokens. | [`#186`](https://github.com/o19s/chorus-opensearch-edition/pull/186) |
-| **08** | **[Chorus OpenSearch](https://github.com/o19s/chorus-opensearch-edition)** | Migrated React root mounting lifecycle to React 18 `createRoot` API to resolve console deprecation errors.<br/>Fixed uncontrolled input state warnings in `AlgoPicker` by initializing comparison configs to empty strings. | [`#184`](https://github.com/o19s/chorus-opensearch-edition/pull/184) |
+| **01** | **[OpenSearch Dashboards](https://github.com/opensearch-project/dashboards-search-relevance)** | Hardened image preview rendering in Search Relevance Workbench against non-string and malformed schema field values.<br/>Prevented uncaught type error crashes and stabilized visual comparisons across search result schemas in React & TypeScript. | [`#973`](https://github.com/opensearch-project/dashboards-search-relevance/pull/973) |
+| **02** | **[Chorus OpenSearch](https://github.com/o19s/chorus-opensearch-edition)** | Implemented standalone Product Detail Page (`/product/:asin`) routing using React Router v6 with direct OpenSearch query middleware.<br/>Decoupled `CLICK_THROUGH` and conversion telemetry from cart actions, eliminating fabricated tracking events. | [`#192`](https://github.com/o19s/chorus-opensearch-edition/pull/192) |
+| **03** | **[Chorus OpenSearch](https://github.com/o19s/chorus-opensearch-edition)** | Resolved cross-session cart state desynchronization by replacing DOM mutation with an event-driven `cart_updated` custom event bus.<br/>Upgraded Docker environment to Node 20 and established an automated Playwright E2E integration test suite in GitHub Actions CI. | [`#190`](https://github.com/o19s/chorus-opensearch-edition/pull/190) |
+| **04** | **[Chorus OpenSearch](https://github.com/o19s/chorus-opensearch-edition)** | Enforced storage persistence for `client_id` and `session_id` in localStorage and sessionStorage to preserve user sessions across page reloads.<br/>Corrected schema field mappings for search queries and brand facet filters (`Brand.keyword` to `brand.keyword`). | [`#188`](https://github.com/o19s/chorus-opensearch-edition/pull/188) |
+| **05** | **[Chorus OpenSearch](https://github.com/o19s/chorus-opensearch-edition)** | Fixed product card `undefined $` pricing and missing brand labels using defensive property guards.<br/>Corrected UBI analytics payload identifiers by mapping undefined `item.id` to valid `item.asin` tokens. | [`#186`](https://github.com/o19s/chorus-opensearch-edition/pull/186) |
+| **06** | **[Chorus OpenSearch](https://github.com/o19s/chorus-opensearch-edition)** | Migrated React root mounting lifecycle to React 18 `createRoot` API to resolve console deprecation errors.<br/>Fixed uncontrolled input state warnings in `AlgoPicker` by initializing comparison configs to empty strings. | [`#184`](https://github.com/o19s/chorus-opensearch-edition/pull/184) |
+| **07** | **[OpenSearch Go SDK](https://github.com/opensearch-project/opensearch-go)** | Re-architected bulk indexing with worker-partitioned queues and deterministic `documentID` shard hashing.<br/>Eliminated goroutine write contention with lock-free atomic round-robin fallback for unkeyed records. | [`#950`](https://github.com/opensearch-project/opensearch-go/pull/950) |
+| **08** | **[OneBusAway Watchdog](https://github.com/OneBusAway/watchdog)** | Fixed dropped server recovery attribution by preserving original failing server metadata tags during reconciliation.<br/>Purged dead `duplicateEligible` logic and resolved false-positive Sentry recovery reporting for shared identities. | [`#183`](https://github.com/OneBusAway/watchdog/pull/183) |
 | **09** | **[Quepid](https://github.com/o19s/quepid)** | Hardened Docker orchestration with service healthchecks to resolve Rails worker and MySQL startup race conditions.<br/>Added configurable host port overrides (`APP_PORT`) and type-coerced `SOLID_QUEUE_POLLING` float parsing. | [`#1726`](https://github.com/o19s/quepid/pull/1726) |
 | **10** | **[Meshery](https://github.com/meshery/meshery)** | Contributed community attendance verification and developer introduction to the CNCF Meshery repository.<br/>Adhered to CNCF Developer Certificate of Origin (DCO) commit sign-off and contribution standards. | [`#20145`](https://github.com/meshery/meshery/pull/20145) |
 
@@ -87,11 +87,21 @@
 
 ### Featured Projects
 
+#### SkillSphere &mdash; Real-Time Coding Arena <a href="https://github.com/yanaix10/Skill-Sphere-"><img align="right" src="https://img.shields.io/badge/GitHub-0d1117?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a><a href="https://xskillsphere.vercel.app/"><img align="right" hspace="4" src="https://img.shields.io/badge/Live_Demo-10b981?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8%2BPGxpbmUgeDE9IjIiIHkxPSIxMiIgeDI9IjIyIiB5Mj0iMTIiLz48cGF0aCBkPSJNMTIgMmExNS4zIDE1LjMgMCAwIDEgNCAxMCAxNS4zIDE1LjMgMCAwIDEtNCAxMCAxNS4zIDE1LjMgMCAwIDEtNC0xMCAxNS4zIDE1LjMgMCAwIDEgNC0xMHoiLz48L3N2Zz4%3D" alt="Live Demo" /></a>
+
+*React &bull; Node.js &bull; Socket.io &bull; Monaco Editor &bull; MongoDB &bull; Tailwind CSS*
+
+- **Event-Driven WebSocket Gateway**: Architected 1v1 duel state and live editor synchronization over Socket.io with automated heartbeat pinging and disconnect recovery.
+- **Sandboxed Execution & Verdict Streaming**: Integrated Monaco Editor with isolated execution sandboxes (Piston API) to run multi-language test suites and stream live verdicts.
+- **Matchmaking & Stats Engine**: Engineered room-based matchmaking lobbies with Elo rating calculations, synchronized match timers, and MongoDB duel tracking.
+
+<br/>
+
 #### Doodle.io &mdash; Collaborative Canvas Multiplayer Game <a href="https://github.com/yanaix10/Doodle.io"><img align="right" src="https://img.shields.io/badge/GitHub-0d1117?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a><a href="https://doodle-io-lake.vercel.app/"><img align="right" hspace="4" src="https://img.shields.io/badge/Live_Demo-10b981?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8%2BPGxpbmUgeDE9IjIiIHkxPSIxMiIgeDI9IjIyIiB5Mj0iMTIiLz48cGF0aCBkPSJNMTIgMmExNS4zIDE1LjMgMCAwIDEgNCAxMCAxNS4zIDE1LjMgMCAwIDEtNCAxMCAxNS4zIDE1LjMgMCAwIDEtNC0xMCAxNS4zIDE1LjMgMCAwIDEgNC0xMHoiLz48L3N2Zz4%3D" alt="Live Demo" /></a>
 
 *React &bull; Node.js &bull; Socket.io &bull; Express &bull; HTML5 Canvas &bull; Tailwind CSS*
 
-- **Sub-50ms Vector Streaming**: Broadcasts high-frequency canvas stroke coordinates over WebSockets with sub-50ms latency across 10+ concurrent multiplayer sessions.
+- **Bidirectional Vector Streaming**: Broadcasts high-frequency 2D Canvas stroke paths and state resets over WebSockets with smooth rendering across 10+ concurrent multiplayer sessions.
 - **Typo-Tolerant Guess Engine**: Constructed fuzzy guess validation using Levenshtein distance algorithms (80% similarity threshold) for progressive clue reveals.
 - **Multiplayer Room State**: Managed in-memory game room lobbies, turn-based round timers, and live leaderboard calculations.
 
@@ -114,16 +124,6 @@
 - **High-Concurrency Core**: Built a non-blocking TCP key-value server from scratch in C++ using POSIX sockets and a pre-allocated worker thread pool.
 - **Granular Locking & O(1) LRU**: Integrated reader-writer locks (`pthread_rwlock`) for concurrent read throughput paired with an O(1) LRU eviction memory cache.
 - **Durability & Protocol Engine**: Implemented an Append-Only File (AOF) persistence logging engine with crash recovery state replay and a custom RESP command parser.
-
-<br/>
-
-#### SkillSphere &mdash; Real-Time Coding Arena <a href="https://github.com/yanaix10/Skill-Sphere-"><img align="right" src="https://img.shields.io/badge/GitHub-0d1117?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a><a href="https://xskillsphere.vercel.app/"><img align="right" hspace="4" src="https://img.shields.io/badge/Live_Demo-10b981?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8%2BPGxpbmUgeDE9IjIiIHkxPSIxMiIgeDI9IjIyIiB5Mj0iMTIiLz48cGF0aCBkPSJNMTIgMmExNS4zIDE1LjMgMCAwIDEgNCAxMCAxNS4zIDE1LjMgMCAwIDEtNCAxMCAxNS4zIDE1LjMgMCAwIDEtNC0xMCAxNS4zIDE1LjMgMCAwIDEgNC0xMHoiLz48L3N2Zz4%3D" alt="Live Demo" /></a>
-
-*React &bull; Node.js &bull; Socket.io &bull; Monaco Editor &bull; MongoDB &bull; Tailwind CSS*
-
-- **Sub-100ms Keystroke Sync**: Architected low-latency 1v1 duel state and editor synchronization over Socket.io with automated heartbeat disconnect recovery.
-- **Sandboxed Code Execution**: Integrated Monaco Editor with isolated execution sandboxes (Piston API) to run multi-language test suites and stream live verdicts.
-- **Competitive Matchmaking**: Engineered room-based matchmaking lobbies with Elo rating calculations, synchronized match timers, and MongoDB duel tracking.
 
 ---
 
