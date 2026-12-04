@@ -54,7 +54,7 @@
 
 #### DevOps & Infrastructure
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=arch,linux,docker,git,githubactions,postman,cloudflare,cmake&theme=dark" alt="DevOps & Infrastructure" />
+  <img src="https://skillicons.dev/icons?i=arch,linux,docker,git,cmake&theme=dark" alt="DevOps & Infrastructure" />
 </a>
 
 <br/>
