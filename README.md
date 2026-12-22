@@ -87,6 +87,16 @@
 
 ### Featured Projects
 
+#### LLM Gateway &mdash; OpenAI-Compatible AI Proxy &amp; Control Plane <a href="https://github.com/yanaix10/llm-gateway"><img align="right" src="https://img.shields.io/badge/GitHub-0d1117?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a><a href="https://llm-gateway-96c4.onrender.com/"><img align="right" hspace="4" src="https://img.shields.io/badge/Live_URL-10b981?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8%2BPGxpbmUgeDE9IjIiIHkxPSIxMiIgeDI9IjIyIiB5Mj0iMTIiLz48cGF0aCBkPSJNMTIgMmExNS4zIDE1LjMgMCAwIDEgNCAxMCAxNS4zIDE1LjMgMCAwIDEtNCAxMCAxNS4zIDE1LjMgMCAwIDEtNC0xMCAxNS4zIDE1LjMgMCAwIDEgNC0xMHoiLz48L3N2Zz4%3D" alt="Live URL" /></a>
+
+*Python &bull; FastAPI &bull; Redis &bull; React &bull; TypeScript &bull; Prometheus &bull; OpenTelemetry*
+
+- **Atomic Quotas & Auth**: Implemented SHA-256 API key validation, windowed team spend caps, and atomic Redis Lua token-bucket rate limiting across gateway instances.
+- **Smart Routing & Failover**: Built prompt-complexity routing (`auto`), Redis exact-match response caching, and per-provider circuit breakers failing over across Groq, Gemini, and Ollama.
+- **Streaming & Control Plane**: Added SSE completion streaming with pre-stream checks, Prometheus metrics, OpenTelemetry spans, and a React/Recharts dashboard with stage-by-stage trace waterfalls.
+
+<br/>
+
 #### SkillSphere &mdash; Real-Time Coding Arena <a href="https://github.com/yanaix10/Skill-Sphere-"><img align="right" src="https://img.shields.io/badge/GitHub-0d1117?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a><a href="https://xskillsphere.vercel.app/"><img align="right" hspace="4" src="https://img.shields.io/badge/Live_Demo-10b981?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8%2BPGxpbmUgeDE9IjIiIHkxPSIxMiIgeDI9IjIyIiB5Mj0iMTIiLz48cGF0aCBkPSJNMTIgMmExNS4zIDE1LjMgMCAwIDEgNCAxMCAxNS4zIDE1LjMgMCAwIDEtNCAxMCAxNS4zIDE1LjMgMCAwIDEtNC0xMCAxNS4zIDE1LjMgMCAwIDEgNC0xMHoiLz48L3N2Zz4%3D" alt="Live Demo" /></a>
 
 *React &bull; Node.js &bull; Socket.io &bull; Monaco Editor &bull; MongoDB &bull; Tailwind CSS*
